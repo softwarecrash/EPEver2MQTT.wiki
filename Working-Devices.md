@@ -1,20 +1,19 @@
--[x] EPEVER Tracer 1206AN (Confirmed)
+- [x] EPEVER Tracer 1206AN (Confirmed)
 
--[x] EPEVER Tracer 2210AN (Confirmed)
+- [x] EPEVER Tracer 2210AN (Confirmed)
 
--[x] EPEVER Tracer 3210AN (Confirmed)
+- [x] EPEVER Tracer 3210AN (Confirmed)
 
--[x] EPEVER Tracer 4210AN (confirmed)
+- [x] EPEVER Tracer 4210AN (confirmed)
 
--[x] EPEVER Tracer 5415AN (Confirmed)
+- [x] EPEVER Tracer 5415AN (Confirmed)
 
--[x] EPEVER Tracer 5420AN (Confirmed)
+- [x] EPEVER Tracer 5420AN (Confirmed)
 
--[x] EPEVER Tracer 6415AN (Confirmed)
+- [x] EPEVER Tracer 6415AN (Confirmed)
 
--[x] EPEVER XTRA 4415 (confirmed)
-
--[x] EPEVER XTRA 3415N (confirmed)
+- [x] EPEVER XTRA 4415 (confirmed)
+- [x] EPEVER XTRA 3415N (confirmed)
 
 -[x] EPEVER XTRA 3210N (confirmed)
 
