@@ -1,4 +1,5 @@
 - [x] EPEVER Tracer 1206AN (Confirmed)
+- [x] EPEVER Tracer 1210AN (Confirmed)
 - [x] EPEVER Tracer 2210AN (Confirmed)
 - [x] EPEVER Tracer 3210AN (Confirmed)
 - [x] EPEVER Tracer 4210AN (confirmed)
