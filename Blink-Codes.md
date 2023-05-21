@@ -2,7 +2,7 @@
 
   1x all ok - Working
 
-  2x no BMS Connection
+  2x no Connection to the EPEver
 
   3x no MQTT Connection
 
