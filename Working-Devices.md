@@ -12,4 +12,4 @@
 
 
 - from protocol it should work with LS-B VS-B Tracer-B Tracer-A ITracer ETracer Series
-- have you sucessfull run it on another devices? please tell me your device
+- have you sucessfull run it on another devices? [**Please tell us your device**](https://github.com/softwarecrash/EPEver2MQTT/issues/new?assignees=&labels=working+device&projects=&template=working_device.yaml&title=New+working+device)
