@@ -1,4 +1,4 @@
-For Classic MQTT Mode, Modify the LOAD_STATE DataPoint with true or false
+For Classic MQTT Mode, Modify the ```LOAD_STATE``` DataPoint with true or false
 
 For Json mode, just send:
 ```
