@@ -1,1 +1,1 @@
-![image](https://github.com/softwarecrash/EPEver2MQTT/assets/17761850/d6e2a5e9-f0dc-41a2-8152-c00a3d82a6aa)
+![image](https://github.com/softwarecrash/EPEver2MQTT/assets/17761850/e6e87f80-beb7-4677-81f5-bf74fadcc9ed)
