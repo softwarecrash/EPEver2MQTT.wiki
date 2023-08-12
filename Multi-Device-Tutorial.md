@@ -7,7 +7,9 @@ You must set the device ID successively, like 1..2..3..4..
 If you have more than one device, choose one that should have ID 1. You don't have to change anything for it. All EPEvers are delivered with the ID 1.
 
 Connect then the second device **alone** to the ESP/Wemos.
+
 Set the device ID with the following URL `http://<ESP-IP>/set?devid=2`
+
 You'll get a message if the ID is set.
 
 Then connect the next device **alone** to the Wemos and call the url again with the next ID number (`http://<ESP-IP>/set?devid=3`)
