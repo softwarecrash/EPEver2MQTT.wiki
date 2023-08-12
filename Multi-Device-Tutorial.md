@@ -1,18 +1,19 @@
-The epever project support multiple devices
+The EPEver project supports multiple devices.
 
-you can set up the multi device without a extra cable or pc
+You can set up the multi devices without an extra cable or pc. Now the Wemos can do that, too.
 
-you must set the device id successively, like 1..2..3..4..
+You must set the device ID successively, like 1..2..3..4..
 
-connect the first device alone to the esp
-set the device id with the following URL `http://<EPEver2MQTT.local>/set?devid=<1>`
+If you have more than one device, choose one that should have ID 1. You don't have to change anything for it. All EPEvers are delivered with the ID 1.
 
-youn will get a message if the state of set de id
+Connect then the second device **alone** to the ESP/Wemos.
+Set the device ID with the following URL `http://<ESP-IP>/set?devid=2`
+You'll get a message if the ID is set.
 
-then connect the next device alone to the esp and call the url again with the next id number
+Then connect the next device **alone** to the Wemos and call the url again with the next ID number (`http://<ESP-IP>/set?devid=3`)
 
-repeat this until all your devices have uniquey successively device id´s
+Repeat this until all your devices have unique successively set device ID´s.
 
-now you can connect all devices to the esp, connect every RS485 A+ and B+ with the others, and with the esp
+Now you can connect all devices to the ESP/Wemos, connect every RS485 A+ and B+ with the others, and with the ESP/Wemos. If the EPEvers all have two RS485 ports, then simply connect from first to second to third, etc. with RJ45 cables.
 
-at last, set in the settings of the esp the quantity of your devices
+At last, set in the settings of the ESP/Wemos the quantity of your devices.
