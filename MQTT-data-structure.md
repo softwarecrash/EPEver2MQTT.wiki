@@ -1,1 +1,1 @@
-![image](https://github.com/softwarecrash/EPEver2MQTT/assets/17761850/e6e87f80-beb7-4677-81f5-bf74fadcc9ed)
+![Epever Datenstruktur](https://github.com/softwarecrash/EPEver2MQTT/assets/17761850/63c16b78-954f-4b7b-bf67-89082503ba98)
