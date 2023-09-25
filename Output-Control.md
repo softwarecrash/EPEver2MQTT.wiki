@@ -3,6 +3,7 @@ For Classic MQTT Mode, Modify the ```LOAD_STATE``` DataPoint with ```true``` or 
 For Json mode, just send 
 
 ```{"EP_1":{"LiveData":{"LOAD_STATE":false},},}``` 
+
 or 
 
 ```{"EP_1":{"LiveData":{"LOAD_STATE":false},},}```
