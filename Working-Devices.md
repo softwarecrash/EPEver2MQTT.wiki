@@ -7,6 +7,7 @@
 - [x] EPEVER Tracer 5420AN (confirmed)
 - [x] EPEVER Tracer 6415AN (confirmed)
 - [x] EPEVER Tracer 8420AN (confirmed)
+- [x] EPEVER Tracer 10420AN (confirmed)
 - [x] EPEVER XTRA 4415 (confirmed)
 - [x] EPEVER XTRA 3415N (confirmed)
 - [x] EPEVER XTRA 3210N (confirmed)
