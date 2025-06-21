@@ -13,6 +13,7 @@
 - [x] EPEVER XTRA 3415N (confirmed)
 - [x] EPEVER XTRA 3210N (confirmed)
 - [x] MPPT XTRA-N XTRA4210N (confirmed)
+- [x] MPPT XTRA-N XTRA4215N G3 BLE (confirmed)
 
 
 - from protocol it should work with LS-B VS-B Tracer-B Tracer-A ITracer ETracer Series
