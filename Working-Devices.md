@@ -9,7 +9,7 @@
 - [x] EPEVER Tracer 8420AN (confirmed)
 - [x] EPEVER Tracer 10415AN (confirmed)
 - [x] EPEVER Tracer 10420AN (confirmed)
-- [x] EPEVER Tracer 2610BP (confirmed)
+- [x] EPEVER Tracer 2610BP [confirmed](https://github.com/softwarecrash/EPEver2MQTT/issues/71)
 - [x] EPEVER XTRA 4415 (confirmed)
 - [x] EPEVER XTRA 3415N (confirmed)
 - [x] EPEVER XTRA 3210N (confirmed)
